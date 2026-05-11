@@ -26,7 +26,7 @@ evaluating, and comparing ML models on real-world data.
 
 #### 📫 Get in touch
 - LinkedIn: [sukrucanzeybekoglu](https://www.linkedin.com/in/sukrucanzeybekoglu/)
-- Email: *sukruzeybekogluis@gma,l..com*
+- Email: *sukruzeybekogluis@gmail.com*
 
 ---
 
