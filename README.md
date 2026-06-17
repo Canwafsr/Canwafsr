@@ -12,7 +12,7 @@ evaluating, and comparing ML models on real-world data.
 - Writing clear, reproducible notebooks that explain *why* a model works — not just *that* it works
 
 #### 🧰 Tools I work with
-- **Languages:** Python, SQL (basics)
+- **Languages:** Python, SQL (basics), EViews
 - **Data:** pandas, NumPy
 - **Visualization:** matplotlib, seaborn
 - **Machine Learning:** scikit-learn
@@ -23,6 +23,7 @@ evaluating, and comparing ML models on real-world data.
 - Gradient boosting libraries (XGBoost, LightGBM)
 - SQL for data analysis
 - Communicating model results to non-technical audiences
+- Macroeconomic Models
 
 #### 📫 Get in touch
 - LinkedIn: [sukrucanzeybekoglu](https://www.linkedin.com/in/sukrucanzeybekoglu/)
